@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-morgue-darker text-morgue-text font-pixel;
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+  }
+}
+
+@layer components {
+  .retro-button {
+    @apply px-6 py-3 bg-morgue-light border-2 border-morgue-border text-morgue-text font-bold uppercase tracking-wider;
+    @apply shadow-outset;
+    @apply transition-all duration-150;
+    @apply hover:scale-105 hover:bg-morgue-border active:scale-95;
+    @apply disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100;
+  }
+
+  .retro-button-primary {
+    @apply retro-button bg-morgue-accent border-morgue-accent text-white;
+    @apply hover:bg-red-900;
+  }
+
+  .retro-input {
+    @apply px-4 py-2 bg-morgue-dark border-2 border-morgue-border text-morgue-text;
+    @apply shadow-inset;
+    @apply focus:outline-none focus:border-morgue-accent;
+  }
+
+  .retro-panel {
+    @apply bg-morgue-dark/90 border-2 border-morgue-border p-6;
+    @apply shadow-outset;
+    @apply backdrop-blur-sm;
+  }
+
+  .retro-card {
+    @apply bg-morgue-light/80 border-2 border-morgue-border p-4;
+    @apply shadow-outset;
+    @apply hover:scale-105 transition-transform duration-150 cursor-pointer;
+  }
+}
